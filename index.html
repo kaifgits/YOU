@@ -88,7 +88,7 @@ function draw(now){
   if(a>0){
     x.globalAlpha=a;x.textAlign='center';x.fillStyle='#a8174f';x.shadowColor='#fff';x.shadowBlur=12;
     x.font=`bold ${Math.min(W*.09,H*.07)*(1+.04*Math.sin(t*4))}px monospace`;
-    const ty=Math.min(box.y+box.h+H*.09,H*.9);x.fillText('Miss you, Tara \u2764',W/2,ty);x.font=`${Math.min(W*.045,22)}px cursive`;x.fillText('Can\'t wait to see you again!',W/2,ty+Math.min(H*.065,40));
+    const ty=Math.min(box.y+box.h+H*.09,H*.9);x.fillText('Miss you, Tara \u2764',W/2,ty);x.font=`${Math.min(W*.045,22)}px cursive`;x.fillText('A tight hug and lots of love 💕',W/2,ty+Math.min(H*.065,40));
     x.globalAlpha=1;x.shadowBlur=0;
   }
   requestAnimationFrame(draw);
